@@ -197,7 +197,7 @@ Entre los factores reportados aparecen:
 - ausencia de personal docente;
 - debilidades del programa de alimentación escolar.
 
-El Programa de Alimentación Escolar (PAE) alcanza aproximadamente a 62% de los escolarizados, pero la continuidad reportada es mucho menor: alrededor de 29% recibe comida todos los días, 59% sólo algunos días y 11% casi nunca o nunca. Los porcentajes se reproducen con sus categorías reportadas y están sujetos a redondeo; no deben combinarse con otras cifras sin confirmar universo y denominador.
+El Programa de Alimentación Escolar (PAE) alcanza aproximadamente a 62% de los escolarizados, pero la continuidad reportada es mucho menor: alrededor de 29% recibe comida todos los días, 59% sólo algunos días y 11% casi nunca o nunca. La fuente secundaria atribuye el desglose a inscritos/beneficiarios del PAE; falta verificar el universo exacto y el denominador en la ficha y cuestionario de ENCOVI. Las categorías suman 99% por redondeo y no deben combinarse con otras cifras sin esa comprobación.
 
 En octubre de 2026 se difundió además la afirmación oficial de que el PAE garantiza atención diaria a más de 2,5 millones de estudiantes. La revisión de Cotejo encontró un anuncio de aumento de 2 a 2,5 millones de platos distribuidos, pero los datos públicos no permiten verificar que sean 2,5 millones de estudiantes distintos atendidos cada día. **Platos servidos, raciones, estudiantes beneficiarios y receptores diarios no son unidades intercambiables.** Debe contrastarse con registros de entrega por escuela, días efectivos, matrícula, asistencia y calidad nutricional.
 
