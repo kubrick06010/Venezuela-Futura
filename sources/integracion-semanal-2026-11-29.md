@@ -67,7 +67,7 @@ No se convierte la proyección de crecimiento o inversión petrolera incluida en
 
 ## Suplemento de auditoría diaria — 29 de noviembre (segunda revisión)
 
-Esta revisión complementaria cotejó las notas diarias accesibles del **27, 28 y 29 de noviembre** con el corpus actual y la integración ya publicada hoy. No sustituye la limitación anterior: las notas de los días **23–26 de noviembre** no se recuperaron completas, por lo que la auditoría diaria del periodo sigue siendo parcial.
+Esta revisión complementaria cotejó las notas diarias accesibles del **27, 28 y 29 de noviembre** con el corpus actual y la integración ya publicada hoy. Las notas de los días **23–26 de noviembre** no se recuperaron completas, por lo que la auditoría diaria sigue siendo parcial. Se hizo una búsqueda pública fresca de esos días: lo que apareció con mayor valor —deuda y diálogo político— ya estaba incorporado en la integración principal; no se reconstruyen notas diarias ni se afirma que esta búsqueda sustituya su recuperación.
 
 ### Hallazgos diarios que sí añaden evidencia y se incorporan
 
