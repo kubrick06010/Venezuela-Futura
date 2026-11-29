@@ -197,7 +197,11 @@ Entre los factores reportados aparecen:
 - ausencia de personal docente;
 - debilidades del programa de alimentación escolar.
 
-El Programa de Alimentación Escolar alcanza aproximadamente a 62% de los escolarizados, pero sólo alrededor de 29% de sus beneficiarios reporta recibirlo todos los días.
+El Programa de Alimentación Escolar (PAE) alcanza aproximadamente a 62% de los escolarizados, pero la continuidad reportada es mucho menor: alrededor de 29% recibe comida todos los días, 59% sólo algunos días y 11% casi nunca o nunca. Los porcentajes se reproducen con sus categorías reportadas y están sujetos a redondeo; no deben combinarse con otras cifras sin confirmar universo y denominador.
+
+En octubre de 2026 se difundió además la afirmación oficial de que el PAE garantiza atención diaria a más de 2,5 millones de estudiantes. La revisión de Cotejo encontró un anuncio de aumento de 2 a 2,5 millones de platos distribuidos, pero los datos públicos no permiten verificar que sean 2,5 millones de estudiantes distintos atendidos cada día. **Platos servidos, raciones, estudiantes beneficiarios y receptores diarios no son unidades intercambiables.** Debe contrastarse con registros de entrega por escuela, días efectivos, matrícula, asistencia y calidad nutricional.
+
+Fuentes: [ENCOVI 2025, distribución de frecuencia del PAE](https://monitoreamos.com/venezuela/encovi-2025-solo-3-de-cada-10-ninos-recibe-alimentacion-escolar-diaria) (reproducción de resultados de la encuesta); [Cotejo, revisión de la afirmación sobre 2,5 millones de estudiantes, 19-10-2026](https://cotejo.info/2026/10/media-verdad-delcy-rodriguez-pae-garantiza-alimentacion-diaria-2-millones-estudiantes/).
 
 UNICEF ha documentado además problemas de aprendizaje, pérdida de docentes, reducción de días efectivos de clase e infraestructura deteriorada.
 
