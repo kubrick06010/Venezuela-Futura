@@ -77,6 +77,18 @@ El límite territorial no termina en la salida de la planta. Deben observarse ex
 
 No se propone todavía escalar Guayo ni copiar Lima. El siguiente paso es conseguir registros y diseñar un piloto verificable; los vacíos de calidad, energía y mantenimiento forman parte del resultado de esta revisión, no deben rellenarse con beneficios supuestos.
 
+## Contrato por niveles de servicio: mecanismo comparado para mantenimiento vial
+
+Las guías del Banco Mundial de 2026 para contratos basados en desempeño (PBC) en gestión de activos viales organizan el contrato alrededor de niveles de servicio verificables, con etapas que pueden incluir recuperación inicial, rehabilitación, mejoras, mantenimiento rutinario y respuesta a emergencias. El mecanismo es una alternativa a comparar con contratos por cantidades de obra, gestión pública directa, concesiones u otras formas de provisión; **no es una recomendación automática de privatización ni PPP**.
+
+La opción sólo es evaluable si existe inventario y línea base suficientemente fiables, estándares objetivos y medibles, inspección independiente y consistente, mecanismo de pago/deducciones, gestión de riesgos, resolución de disputas, datos públicos, capacidad de administrar el contrato y financiación multianual creíble. El contrato puede trasladar ciertos riesgos, pero no elimina responsabilidad pública por acceso, seguridad, derechos, asequibilidad ni supervisión. Puede también crear obligaciones fiscales largas y complejidad, y ser inadecuado cuando el servicio/activo no puede medirse con fiabilidad o el mercado no es competitivo.
+
+La evidencia comparada debe leerse con cautela: el estudio del Banco Mundial sobre seis casos (Argentina, Botswana, Laos, Liberia, Nueva Zelanda y Florida) reconoce que la comparación simultánea es difícil por vacíos de datos históricos y muestras demasiado pequeñas para conclusiones estadísticamente robustas. No se adoptan aquí estimaciones de ahorro como coeficientes transferibles a Venezuela.
+
+**Pregunta de diseño para el proyecto:** ¿en qué activos y territorios, con qué capacidad institucional, datos, competencia y protección al usuario, una contratación por desempeño podría sostener servicio mejor que alternativas, y cómo se comparan sus riesgos de captura, exclusión, fiscalidad y dependencia?
+
+Fuentes: [Banco Mundial, guías avanzadas PBC para gestión vial (2026)](https://ppp.worldbank.org/library/how-prepare-and-execute-performance-based-contracts-road-asset-management-advanced-users); [Banco Mundial, comparación de contratos y eficiencia (2023), con límites de muestra/datos](https://blogs.worldbank.org/en/transport/performance-based-contracts-promoting-quality-road-maintenance-and-economic-efficiency).
+
 ## Fuentes y trazabilidad
 
 1. UNICEF Venezuela, Alejandra Pocaterra, 12-07-2023, [«Yo voy con mi hermana en curiara, con un balde. Y busco agua para tomar, cocinar, lavar»](https://www.unicef.org/venezuela/historias/yo-voy-con-mi-hermana-en-curiara-con-un-balde-y-busco-agua-para-tomar-cocinar-lavar). Fuente primaria del implementador; relato de instalación, no evaluación independiente.
