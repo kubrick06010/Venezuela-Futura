@@ -87,6 +87,17 @@ tierra potencial
 
 Y estudiar combustible, riego, semillas, fertilizantes, crédito, almacenamiento, carreteras, refrigeración y comercialización como partes de un mismo sistema alimentario.
 
+### Compra pública escolar como mecanismo de encadenamiento territorial: comparación, no trasplante
+
+El programa brasileño PNAE ofrece un mecanismo institucional que merece comparación con las preguntas de Venezuela Futura: desde 2026, al menos **45% de los recursos federales transferidos por FNDE** debe destinarse a compras directas de agricultura familiar. La Resolución CD/FNDE 17/2026 ordena criterios territoriales —primero productores del municipio, luego escalas regionales, estatal y nacional— y refuerza prioridad para mujeres, jóvenes agricultores, asentamientos de reforma agraria, indígenas y quilombolas.
+
+**Qué aporta como caso:** muestra cómo un programa de alimentación puede conectar nutrición escolar, demanda pública, producción local, reglas de compra, inclusión y control de ejecución. No demuestra que una cuota equivalente sea adecuada para Venezuela. La transferibilidad depende de oferta estacional y calidad, capacidad de agregación y entrega, precios, almacenamiento, inocuidad, competencia, presupuesto, transparencia, supervisión y mecanismos de queja; tampoco debe restringir el acceso de estudiantes cuando la producción local sea insuficiente.
+
+La pregunta venezolana sigue abierta: ¿qué combinación de compras locales, regionales e importación puede garantizar alimentación segura, variada, asequible y continua, mientras fortalece productores sin convertir una preferencia territorial en barrera o renta de captura?
+
+Fuentes: [FNDE, nueva resolución sobre compra de agricultura familiar para alimentación escolar, 27-10-2026](https://www.gov.br/fnde/pt-br/assuntos/noticias/nova-resolucao-aprimora-compra-de-alimentos-da-agricultura-familiar-para-a-alimentacao-escolar); [MDA, Resolución CD/FNDE 17/2026 y criterios de selección, 28-10-2026](https://www.gov.br/mda/pt-br/noticias/2026/10/nova-resolucao-do-pnae-traz-novas-regras-para-fortalecer-a-agricultura-familiar-e-amplia-oportunidades-de-comercializacao).
+
+
 ## 4. Petróleo
 
 La AIE estimó producción venezolana de crudo de aproximadamente 1,12 millones de barriles diarios en julio de 2026. El PNUD situó el promedio del primer semestre alrededor de 1,09 millones b/d.
