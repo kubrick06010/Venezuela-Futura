@@ -86,6 +86,16 @@ Quedan por obtener datos de absorción de equipos venezolanos, resultados poster
 
 Lo cerrado aquí es más limitado: existen mecanismos operados y fuentes verificables para diseñar comparaciones; el cuello de botella no se resuelve contando emigrantes o firmando convenios. La prioridad investigadora es observar una cadena completa de capacidad y servicio antes de escalarla.
 
+## Evidencia exploratoria reciente: diáspora científica y vínculos efectivos (2026)
+
+Un estudio publicado en *Frontiers in Research Metrics and Analytics* analizó **337 respuestas válidas** a una encuesta en línea (septiembre de 2025–marzo de 2026) y tres grupos focales. Entre quienes respondieron, 86,6% expresó interés en vincularse con instituciones venezolanas de ciencia, tecnología e innovación; 95,0% manifestó alguna disposición a participar; 30,0% reportó vínculos profesionales activos y 40,9% no tenía vínculos, pero deseaba establecerlos. La falta de financiación (73,3%), de información sobre oportunidades (71,6%), de contactos/redes (56,8%) y de infraestructura (54,8%) fueron barreras auto-reportadas relevantes.
+
+En la muestra, participación en proyectos se asoció fuertemente con vínculos previos: 83,2% entre quienes reportaban vínculos, frente a 18,4% entre quienes no. **Es asociación, no efecto causal demostrado**: selección, confianza, oportunidad, recursos y capacidad institucional pueden explicar parte del patrón.
+
+**Limitación central:** participación voluntaria y difusión por redes; muestra de 38 países, sin diseño estratificado, y sobre-representación posible de científicos ya conectados o interesados. No es una estimación representativa de toda la diáspora ni mide resultados nacionales a escala. La utilidad editorial es acotada pero concreta: aporta evidencia exploratoria que apoya investigar intermediación, oportunidades visibles, financiación, redes, equipos receptores y modalidades remotas/temporales; no sustenta un programa de retorno obligatorio ni una cifra de capacidad disponible.
+
+Fuente: [Frontiers (2026), *The Venezuelan scientific diaspora as a transnational actor: knowledge circulation, STI cooperation, and development*](https://www.frontiersin.org/journals/research-metrics-and-analytics/articles/10.3389/frma.2026.1870192/full) — metodología, resultados y límites de representatividad.
+
 ## Fuentes y alcance
 
 1. [Argentina, Subsidio Milstein](https://www.argentina.gob.ar/ciencia/financiamiento/subsidios-milstein). Diseño; página sin fecha de publicación visible. No acredita convocatoria o financiación vigente.
