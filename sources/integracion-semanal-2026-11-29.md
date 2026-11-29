@@ -63,3 +63,38 @@ No se convierte la proyección de crecimiento o inversión petrolera incluida en
 4. Para diálogo político, convertir los acuerdos de noviembre en una tabla de compromisos con fecha, responsable, evidencia de ejecución y estado disputado, sin tratar la tabla como puntuación política.
 
 **Decisión editorial:** incorporar esta nota de corte; no alterar todavía estimaciones macroeconómicas, escenarios, hoja de ruta ni conclusiones sobre legitimidad. La evidencia nueva modifica el contexto de financiación y el estado de los procesos institucionales, pero aún no justifica inferencias más fuertes.
+
+
+## Suplemento de auditoría diaria — 29 de noviembre (segunda revisión)
+
+Esta revisión complementaria cotejó las notas diarias accesibles del **27, 28 y 29 de noviembre** con el corpus actual y la integración ya publicada hoy. No sustituye la limitación anterior: las notas de los días **23–26 de noviembre** no se recuperaron completas, por lo que la auditoría diaria del periodo sigue siendo parcial.
+
+### Hallazgos diarios que sí añaden evidencia y se incorporan
+
+**PAE: continuidad y verificación de unidades.** ENCOVI 2025 reporta 62% de cobertura nominal; el desglose de frecuencia divulgado indica 29% diario, 59% algunos días y 11% casi nunca/nunca (redondeo; conservar el universo de beneficiarios y no mezclarlo con escolarizados). Cotejo revisó la afirmación oficial de 2,5 millones de estudiantes atendidos diariamente: el anuncio disponible habla de 2,5 millones de platos distribuidos, pero los datos públicos no verifican estudiantes distintos atendidos cada día. Se incorpora en la capa humana como discrepancia de unidad/denominador y tarea de verificación, no como acusación ni cifra definitiva.
+
+**Compra escolar y agricultura local.** Brasil actualizó el PNAE: mínimo de 45% de transferencias federales para compra directa de agricultura familiar, prioridad territorial y criterios sociales. Se añade como mecanismo comparado a capacidad material; no se propone copiar la cuota. Deben compararse oferta, estacionalidad, inocuidad, logística, precios, competencia, presupuesto y protección frente a captura.
+
+**Diáspora científica.** Un estudio 2026 con 337 respuestas voluntarias en línea encuentra interés y disposición elevados, pero menor proporción de vínculos profesionales activos; la asociación entre vínculos previos y participación en proyectos es fuerte dentro de la muestra. Se incorpora a redes/absorción con límites de representatividad y causalidad explícitos.
+
+**Mantenimiento y contratos por desempeño.** Las guías del Banco Mundial 2026 ofrecen etapas y requisitos concretos de contratos basados en niveles de servicio. Se profundiza en activos/tareas/competencias como una alternativa que debe compararse, con requisitos de datos, inspección, capacidad contractual y financiación plurianual. La evidencia de comparación de seis casos no permite conclusiones estadísticamente robustas.
+
+### Temas descartados o pendientes
+
+- **Visión compartida (27 nov.):** sin evidencia nueva; los principios, pluralismo e horizonte intergeneracional ya están en README y principios. No se repite.
+- **Portabilidad de derechos vía MERCOSUR:** no se incorpora como beneficio aplicable a venezolanos. Venezuela continúa suspendida de los derechos y obligaciones inherentes a su condición de Estado Parte; el acuerdo multilateral de seguridad social y su elegibilidad requieren análisis jurídico específico. Se conserva como pregunta de diseño sobre derechos portables, no como entitlement vigente.
+- **Reconstrucción/mantenimiento general (28 nov.):** ya está formulado en el repositorio. Sólo se añade la evidencia específica de PBC y sus condiciones; no se repite el marco general.
+- **Causalidad alimentación→aprendizaje→competencias:** no se cuantifica ni se atribuye un resultado educativo a la alimentación por sí sola; concurren docentes, tiempo de clase, agua, energía, salud, hogar y logística.
+
+### Fuentes clave del suplemento
+
+- [ENCOVI 2025 / frecuencia del PAE (Monitoreamos, 7 mayo 2026)](https://monitoreamos.com/venezuela/encovi-2025-solo-3-de-cada-10-ninos-recibe-alimentacion-escolar-diaria)
+- [Cotejo, verificación de la afirmación de 2,5 millones (19 oct. 2026)](https://cotejo.info/2026/10/media-verdad-delcy-rodriguez-pae-garantiza-alimentacion-diaria-2-millones-estudiantes/)
+- [FNDE, actualización PNAE 45% y compra local (27 oct. 2026)](https://www.gov.br/fnde/pt-br/assuntos/noticias/nova-resolucao-aprimora-compra-de-alimentos-da-agricultura-familiar-para-a-alimentacao-escolar)
+- [MDA, Resolución CD/FNDE 17/2026 y criterios territoriales/sociales (28 oct. 2026)](https://www.gov.br/mda/pt-br/noticias/2026/10/nova-resolucao-do-pnae-traz-novas-regras-para-fortalecer-a-agricultura-familiar-e-amplia-oportunidades-de-comercializacao)
+- [Frontiers, encuesta y grupos focales de diáspora científica (2026)](https://www.frontiersin.org/journals/research-metrics-and-analytics/articles/10.3389/frma.2026.1870192/full)
+- [Banco Mundial, guías avanzadas de PBC para gestión vial (2026)](https://ppp.worldbank.org/library/how-prepare-and-execute-performance-based-contracts-road-asset-management-advanced-users)
+- [Banco Mundial, evidencia comparativa de PBC y límites de muestra (2023)](https://blogs.worldbank.org/en/transport/performance-based-contracts-promoting-quality-road-maintenance-and-economic-efficiency)
+- [MERCOSUR, suspensión de Venezuela (5 ago. 2017)](https://www.mercosur.int/suspension-de-venezuela-en-el-mercosur); [INSS Brasil, acuerdo multilateral de seguridad social](https://www.gov.br/inss/pt-br/direitos-e-deveres/acordos-internacionais/paises/mercosul)
+
+**Decisión editorial de esta segunda revisión:** cuatro profundizaciones en documentos existentes; no se abren nuevas ramas, no se modifican escenarios ni se infiere transición, causalidad o política nacional definitiva. La deuda, BID/CAF y diálogo político de la integración principal no se duplican.
