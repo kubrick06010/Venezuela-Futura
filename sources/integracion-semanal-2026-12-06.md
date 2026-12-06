@@ -3,7 +3,7 @@
 **Periodo de corte:** 30 de noviembre–6 de diciembre de 2026  
 **Última integración:** 29 de noviembre de 2026.  
 **Base revisada:** README y principios editoriales vigentes; integración semanal y suplemento de auditoría del 29 de noviembre; historial reciente de `main`; búsqueda de notas y salidas diarias en el repositorio.  
-**Limitación documental:** no se localizaron nuevas notas diarias ni commits de investigación entre el 30 de noviembre y el 6 de diciembre. Por tanto, no se afirma haber revisado un acumulado diario que no está disponible. Se hizo una comprobación pública complementaria y se separa expresamente de las notas diarias ausentes.
+**Base diaria recuperada:** se revisaron los informes diarios del 30 de noviembre al 6 de diciembre recuperados del historial de conversación. No estaban archivados como nuevos ficheros ni commits en el repositorio; por eso se cotejaron como informes separados del corpus versionado. La revisión pública complementaria se utilizó para verificar fuentes y actualizar el contexto.
 
 ## Síntesis editorial
 
@@ -12,6 +12,54 @@ La novedad con mayor relevancia para el corpus es el anuncio de indultos de la p
 La presentación económica de la oposición del 30 de noviembre añade una propuesta política identificable —auditoría de deuda, reformas regulatorias y una meta de inversión energética de largo plazo—, pero no evidencia de financiación comprometida ni un programa suficientemente especificado para incorporarlo como escenario o recomendación del proyecto.
 
 No se repiten los asuntos de deuda agregada, posibles préstamos puente BID/CAF ni la cuarta ronda de diálogo ya tratados el 29 de noviembre, porque en esta revisión no se encontró evidencia de ejecución posterior que justifique cambiar su estado.
+
+
+## Síntesis de las investigaciones diarias
+
+Los informes diarios de esta semana recorrieron siete preguntas distintas. Se incorporan aquí como síntesis —no como siete propuestas de política— y se conservan sus límites probatorios.
+
+### Capacidades laborales y certificación (30 de noviembre)
+
+El Pasaporte de Habilidades de OIT/Cinterfor reúne **15 países y 46 instituciones**; ocho instituciones completaron la aplicación de una rúbrica de aseguramiento de calidad. Venezuela no aparece entre los países e instituciones del piloto identificado. Esto no demuestra una exclusión permanente ni ausencia de cooperación venezolana en otras iniciativas regionales.
+
+El informe diario distinguió competencia laboral, cualificación académica y habilitación profesional regulada. También revisó iniciativas atribuidas a INCES–UNACOM y APEP, pero su diseño o anuncio no demuestra operación sostenida, reconocimiento de credenciales ni resultados laborales. La implicación válida es una agenda de verificación: quién certifica, con qué estándar, cómo se asegura la calidad, qué reconocimiento existe y qué resultados se observan. Una credencial digital o interoperable no equivale por sí sola a reconocimiento automático.
+
+**Fuente:** [OIT/Cinterfor, Pasaporte de Habilidades: avances y próximos pasos 2026](https://prd.oitcinterfor.org/pasaporte-habilidades-avances-pr%C3%B3ximos-pasos-2026).
+
+### Evaluación de inversiones públicas (1 de diciembre)
+
+La comparación entre Chile y Reino Unido aportó un mecanismo metodológico, no una tasa que deba importarse. El Sistema Nacional de Inversiones chileno separa evaluación técnico-social y decisión de financiación; su evaluación ex post de mediano plazo examina proyectos tras **3–7 años de operación**, incluidos demanda efectiva, costes de operación y mantenimiento, satisfacción usuaria y modelo de gestión. El Green Book británico 2026 exige comparar alternativas y actualizó su tasa social real de descuento a **3,00% para años 1–30, 2,50% para 31–75 y 2,25% desde el año 76**.
+
+**Interpretación:** el aprendizaje transferible es institucional: separar mérito social de disponibilidad presupuestaria, comparar alternativas genuinas y devolver resultados ex post a los supuestos y metodologías ex ante. Las tasas británicas responden a su marco económico y no deben aplicarse a Venezuela sin justificación propia.
+
+**Fuentes:** [Sistema Nacional de Inversiones de Chile: evaluación ex post](https://sni.gob.cl/evaluacion-ex-post/); [HM Treasury, Green Book 2026](https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026); [respuesta a la revisión de tasas de descuento, 28 oct. 2026](https://www.gov.uk/government/publications/green-book-discount-rate-review-2026/green-book-discount-rate-review-hm-treasury-response).
+
+### Suelo, catastro y derechos de tenencia (2–5 de diciembre)
+
+Cuatro informes consecutivos profundizaron una misma cadena institucional: captura de valor del suelo, información catastral, regularización de asentamientos y durabilidad de los derechos después de titular.
+
+- **Base fiscal venezolana:** la Ley Orgánica del Poder Público Municipal establece que la contribución por plusvalía sólo puede crearse cuando el incremento de valor alcance el umbral legal del 25%; la contribución no puede superar el 15% de la plusvalía. La contribución por mejoras tiene un límite del 50% del coste de la obra o servicio. La armonización tributaria de 2023 incorpora parámetros y avalúos, pero no prueba por sí sola aplicación homogénea, recaudación efectiva ni capacidad municipal suficiente.
+- **Catastro y Registro:** la Ley de Geografía, Cartografía y Catastro Nacional de 2000 prevé coordinación nacional y municipal y la integración con el Registro Público mediante código catastral. Debe distinguirse propietario con título, poseedor y ocupante: la cédula catastral, el certificado de empadronamiento, la posesión y el título no son documentos equivalentes. No se verificó implantación nacional, interoperabilidad ni actualización sistemática. La demarcación de tierras indígenas añade obligaciones de consulta y protección colectiva; las observaciones de la OIT sobre el Convenio 169 son un control relevante, no evidencia de cumplimiento.
+- **Regularización comunitaria:** la ley especial venezolana de 2006 reconoce un proceso integral y participativo de regularización, con instrumentos como la Carta del Barrio y protección provisional vinculada a la posesión. La regularización no debe reducirse a emitir títulos: exige diagnóstico urbanístico, servicios, evaluación de riesgo y alternativas de mitigación o reubicación con garantías. Colombia (Ley 2044/2020) permite distinguir saneamiento/titulación de predios y legalización urbanística; Brasil (Ley 13.465/2017) diferencia REURB-S y REURB-E y contempla infraestructura y mejoras como parte del proceso. Son comparadores de mecanismos, no plantillas transferibles.
+- **Durabilidad del título:** la evidencia peruana examinada no respalda una promesa universal de inversión tras titular. Field (2005) encontró un aumento importante de renovaciones de vivienda, en su mayoría autofinanciadas; Molina y Söderbom (2018) hallaron efectos débiles o no significativos entre hogares de menores ingresos y efectos más fuertes en grupos de mayores ingresos; Gutierrez y Molina (2020) documentaron cómo ventas, herencias y transferencias posteriores no registradas pueden devolver activos a la informalidad cuando los costes y trámites registrales son altos.
+
+**Síntesis interpretativa:** un título es un hito, no el resultado final. La seguridad duradera requiere catastro actualizado, registro accesible, protección de la posesión durante el proceso, servicios, gestión del riesgo, capacidad municipal y vías asequibles para inscribir transmisiones posteriores. Deben evitarse dos inferencias: que la titulación produce automáticamente inversión y bienestar, o que la informalidad se resuelve sólo con más documentos. Los impactos distributivos, el desplazamiento, la capacidad de pago, los derechos indígenas y la seguridad frente a riesgos no mitigables deben permanecer visibles.
+
+**Fuentes principales:** [Ley Orgánica del Poder Público Municipal, arts. 181–184](https://www.contraloriadevalera.com.ve/wp-content/uploads/2024/11/Ley-Organica-del-Poder-Publico-Municipal-Gaceta-6.015-del-28-12-2010.pdf); [Ley de Geografía, Cartografía y Catastro Nacional](https://docs.venezuela.justia.com/federales/leyes/ley-de-geografia-cartografia-y-catastro-nacional.pdf); [Ley Especial de Regularización Integral de la Tenencia de la Tierra de los Asentamientos Urbanos Populares](https://www.acnur.org/fileadmin/Documentos/BDL/2008/6650.pdf); [OIT, observación sobre Convenio 169 (2025)](https://normlex.ilo.org/dyn/nrmlx_es/f?p=1000%3A13100%3A0%3A%3ANO%3A13100%3AP13100_COMMENT_ID%2CP13100_COUNTRY_ID%3A4464244%2C102880); [Colombia, Ley 2044 de 2020](https://dapre.presidencia.gov.co/normativa/normativa/LEY%202044%20DEL%2030%20DE%20JULIO%20DE%202020.pdf); [Brasil, Ley 13.465 de 2017](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13465.htm); [Field (2005)](https://academic.oup.com/jeea/article-abstract/3/2-3/279/2280908); [Molina y Söderbom (2018)](https://perueconomics.org/wp-content/uploads/2018/02/WP-119.pdf); [Gutierrez y Molina (2020)](https://www.journals.uchicago.edu/doi/10.1086/703064).
+
+### Capacidad científica residente y transnacional (6 de diciembre)
+
+El informe diario separó tres dimensiones: capacidad científica residente, redes transnacionales y capacidad de articulación. Un análisis bibliométrico de Scopus (2000–2023) estimó que, entre primera y última afiliación observada, 49,87% permanecía en la misma institución venezolana, 30,74% pasaba a otra institución venezolana y el resto aparecía afiliado a instituciones de Sudamérica (7,18%), Norteamérica (6,16%) y Europa (5,51%). La coautoría internacional habría aumentado aproximadamente de 34% a 71%. Afiliaciones bibliográficas no constituyen un censo de migración ni miden por sí solas capacidad efectiva o productividad nacional.
+
+Una encuesta voluntaria de 337 respuestas encontró asociación entre vínculos profesionales previos con Venezuela y participación en proyectos (83,2% frente a 18,4%; V de Cramer 0,52). La muestra es de conveniencia y no representa a toda la diáspora; la asociación no demuestra causalidad. El informe también identificó una convocatoria ACAL/AlumnUSB abierta hasta el **11 de diciembre de 2026**, con hasta USD 10.000 por proyecto (excepcionalmente USD 15.000) y USD 5.000 por pasantía (excepcionalmente USD 6.000), con aval institucional y requisitos específicos. Es una oportunidad concreta para instituciones y equipos elegibles, no prueba de recuperación sistémica. Como comparación de movilidad, FCT Mobility de Portugal registró 456 ayudas y unos EUR 2,8 millones, pero su diseño y población beneficiaria son distintos.
+
+**Interpretación:** la diáspora no sustituye la capacidad residente. Los vínculos previos pueden facilitar colaboración, pero requieren financiación, infraestructura, información, reconocimiento institucional y proyectos con capacidad de absorción local. No atribuir el resultado a una supuesta disposición cultural de los venezolanos.
+
+**Fuentes:** [estudio bibliométrico, Scientometrics (2026), DOI 10.1007/s11192-026-05752-5](https://doi.org/10.1007/s11192-026-05752-5); [estudio de diáspora científica, Frontiers](https://pmc.ncbi.nlm.nih.gov/articles/PMC13590572/); [convocatoria ACAL/AlumnUSB, II edición 2026](https://alumnusb.org/convocatoria-acal/); [FCT Mobility, resultados oficiales](https://www.fct.pt/en/1-a-edicao-do-fct-mobility-financia-mobilidade-com-28-milhoes-de-euros/).
+
+### Decisión sobre la integración de los informes diarios
+
+Se integran como profundizaciones de evidencia y preguntas de diseño, no como nuevas ramas ni como conclusiones nacionales. La línea de suelo y tenencia muestra la convergencia más clara entre los informes del 2 al 5 de diciembre y merece, en la próxima edición estructural, enlazarse a los documentos existentes de territorio, catastro, vivienda y capacidad municipal. La evaluación de inversiones y la certificación de competencias quedan como mecanismos comparados; requieren localizar los documentos existentes pertinentes antes de proponer cambios al corpus. La evidencia científica se conserva como señal concreta de articulación, con la convocatoria ACAL/AlumnUSB como oportunidad fechada y no como indicador de capacidad general.
 
 ## Hallazgos seleccionados
 
