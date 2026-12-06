@@ -109,5 +109,17 @@ Este repositorio está en fase fundacional. Muchos documentos contienen hipótes
 
 La [revisión del 5 de octubre de 2026](sources/gap-map-y-backlog-2026-10-05.md) reconstruye la arquitectura actual, prioriza huecos y propone un backlog trazable. Incluye una [auditoría selectiva de evidencia](sources/auditoria-evidencia-2026-10-05.md) y se conecta con el [método provisional de revisión adaptativa](11-hojas-de-ruta/metodo-de-revision-adaptativa.md). Son instrumentos de investigación sujetos a contraste; no una cartera de obras ni conclusiones nacionales definitivas.
 
-
 La [integración semanal del 29 de noviembre de 2026](sources/integracion-semanal-2026-11-29.md) incorpora evidencia nueva sobre deuda pública divulgada, posibles mecanismos para regularizar atrasos multilaterales y el estado del diálogo político. Un suplemento de auditoría diaria de la misma fecha profundiza en continuidad del PAE y contraste de beneficiarios, compras escolares y agricultura local, vínculos de diáspora científica y contratos por desempeño de mantenimiento; conserva incertidumbres, no abre nuevas ramas ni modifica escenarios.
+
+La [integración semanal del 6 de diciembre de 2026](sources/integracion-semanal-2026-12-06.md) registra el anuncio aún no ejecutado de indultos, contrasta los avances negociadores declarados con las reservas sobre derechos y reformas institucionales, y documenta una propuesta económica opositora sin convertir sus metas de inversión en compromisos o escenarios base.
+
+## Convención de commits
+
+Los mensajes de commit del repositorio se redactan en **español**, de forma breve, descriptiva y preferentemente en imperativo. Deben identificar el cambio sustantivo, no sólo la actividad realizada.
+
+Ejemplos:
+- `Distinguir indultos anunciados de excarcelaciones efectivas`
+- `Contrastar avances declarados y garantías institucionales pendientes`
+- `Documentar límites de la propuesta de inversión energética`
+
+No se reescribe el historial publicado para traducir mensajes antiguos; la convención se aplica a los commits nuevos.
