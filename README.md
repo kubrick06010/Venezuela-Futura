@@ -113,6 +113,8 @@ La [integración semanal del 29 de noviembre de 2026](sources/integracion-semana
 
 La [integración semanal del 6 de diciembre de 2026](sources/integracion-semanal-2026-12-06.md) registra el anuncio aún no ejecutado de indultos, contrasta los avances negociadores declarados con las reservas sobre derechos y reformas institucionales, y documenta una propuesta económica opositora sin convertir sus metas de inversión en compromisos o escenarios base.
 
+La [integración semanal del 13 de diciembre de 2026](sources/integracion-semanal-2026-12-13.md) actualiza la incertidumbre demográfica, distingue recursos hídricos de continuidad y riego efectivo, y separa el marco bilateral de interconexión con Colombia del mercado eléctrico andino.
+
 ## Convención de commits
 
 Los mensajes de commit del repositorio se redactan en **español**, de forma breve, descriptiva y preferentemente en imperativo. Deben identificar el cambio sustantivo, no sólo la actividad realizada.
