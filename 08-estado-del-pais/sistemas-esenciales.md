@@ -226,3 +226,15 @@ La Resolución CAN 2601 de 17 de junio de 2026 aplazó al 1 de febrero de 2030 l
 **Interpretación:** la habilitación regulatoria es una condición necesaria, no prueba de interconexión operativa, capacidad firme, sincronización, medición, despacho, liquidación ni continuidad. No se verificó intercambio comercial sostenido al corte de esta revisión. La oportunidad debe permanecer condicionada a evaluación técnica, garantías de abastecimiento interno, financiación, reglas transparentes y efectos sobre comunidades fronterizas.
 
 Fuentes: [Minenergía Colombia, 10-07-2026](https://minenergia.gov.co/es/sala-de-prensa/noticias-index/colombia-abre-una-nueva-etapa-en-la-integracion-energetica-regional-con-reglas-que-priorizan-el-abastecimiento-interno/); [acuerdo IPSE–Corpoelec, 27-04-2026](https://www.minenergia.gov.co/es/sala-de-prensa/noticias-index/colombia-y-venezuela-reactivan-su-conexion-energetica-con-acuerdo-que-marca-un-nuevo-capitulo-de-integracion-binacional/); [CAN, Resolución 2601/2026](https://www.arielapp.co/es/biblioteca/documento/can-resolucion-2601-de-2026-32fdd9d2).
+
+## Electricidad: déficit, capacidad disponible y soluciones temporales (20-12-2026)
+
+Reuters informó el 14 de diciembre de 2026 que los cortes y el racionamiento se habían hecho más frecuentes y prolongados. La demanda máxima se acercaba a **17.000 MW**; analistas estimaban que las plantas operaban alrededor del **40 % de capacidad**. La nota recoge cortes de hasta 12 horas diarias en algunas zonas y un déficit que el ministro situó en 2.000 MW, frente a estimaciones anteriores superiores a 3.000 MW. Las cifras tienen fuentes y metodologías diferentes; no deben presentarse como una serie homogénea.
+
+Dos barcazas de generación de Karpowership, con capacidad combinada anunciada de **200 MW**, se proyectaban para Maracaibo. A 14 de diciembre, la primera unidad de 80 MW seguía en aguas de Curazao y la conexión eléctrica en Venezuela estaba en ejecución. La capacidad nominal anunciada no equivale a potencia disponible, energía efectivamente generada ni suministro firme. Su operación también depende de combustible, agua, conexión, mantenimiento y logística.
+
+La misma información señala que las interrupciones afectan bombeo de agua, producción de petróleo, hogares y actividad industrial. Conindustria reportó en una encuesta reciente que las fábricas estuvieron sin electricidad durante el 44 % de sus horas de trabajo y que la generación propia costaba en promedio USD 1.550 diarios. Es un resultado de encuesta sectorial, no una medición de todas las empresas del país.
+
+**Interpretación:** una solución temporal puede aliviar una zona, pero no sustituye rehabilitación, mantenimiento, disponibilidad de combustible, gestión de red y financiación sostenida. El déficit eléctrico debe evaluarse junto con continuidad de agua, salud, producción, trabajo y asequibilidad; no sólo por megavatios instalados.
+
+Fuente: [Reuters, 14 de diciembre de 2026](https://www.reuters.com/business/energy/desperate-electricity-venezuelans-hope-barges-will-ease-power-cuts-2026-12-14/).
