@@ -125,3 +125,5 @@ Ejemplos:
 - `Documentar límites de la propuesta de inversión energética`
 
 No se reescribe el historial publicado para traducir mensajes antiguos; la convención se aplica a los commits nuevos.
+
+La [integración semanal del 20 de diciembre de 2026](sources/integracion-semanal-2026-12-20.md) incorpora evidencia reciente sobre el proceso institucional, excarcelaciones, deuda y electricidad, y desarrolla una prueba de estrés sobre la transición electoral sin transferencia efectiva de capacidad estatal. El escenario se trata como hipótesis, no como predicción; se explicitan explicaciones alternativas, derechos y condiciones para reducir el riesgo.
