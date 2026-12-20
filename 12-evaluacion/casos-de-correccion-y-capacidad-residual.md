@@ -95,3 +95,67 @@ Estas puertas no son una norma adoptada. Su diseño debe evitar procedimientos t
 - **N2:** [NASA, NASA Selects Blue Origin to Deliver VIPER Rover to Moon’s South Pole](https://www.nasa.gov/news-release/nasa-selects-blue-origin-to-deliver-viper-rover-to-moons-south-pole/), 19 septiembre 2025.
 - **N3:** [GAO, NASA: Assessments of Major Projects, GAO-25-107591](https://www.gao.gov/products/gao-25-107591), 1 julio 2025.
 - **C1:** [Subsecretaría de Evaluación Social / Capablanca, Evaluación Ex Post de mediano plazo a infraestructura de Agua Potable Rural — Resumen Ejecutivo](https://sni.gob.cl/wp-content/uploads/ResEjecutivo_estudio_APR25.pdf), agosto 2025, especialmente páginas numeradas 3–11. Se leyó el resumen completo; no se afirma haber auditado la base de microdatos.
+
+## Caso de estrés: alternancia electoral sin transferencia efectiva de capacidad estatal (20 de diciembre de 2026)
+
+**Naturaleza:** escenario hipotético formulado el 15 de diciembre de 2026; no es una predicción ni una descripción de una elección ya convocada. Explora qué podría ocurrir si un Gobierno opositor obtiene legitimidad electoral en 2027, pero hereda instituciones, cadenas de mando, redes económicas y autoridades territoriales que no cooperan de forma suficiente con el nuevo Ejecutivo.
+
+### Supuestos que deben probarse, no darse por ciertos
+
+- El Ejecutivo electo no consigue que órganos legislativos, judiciales, fiscales, contralores y administrativos ejerzan sus funciones con independencia y conforme a la nueva legitimidad democrática.
+- Las cadenas de mando militares y policiales están fragmentadas o sujetas a intereses partidistas y económicos.
+- Autoridades territoriales o empresas públicas pueden incumplir obligaciones legales o bloquear servicios.
+- La capacidad fiscal es insuficiente para atender simultáneamente atrasos laborales, pensiones, servicios y reconstrucción.
+- El respaldo externo, las licencias y las condiciones de financiación pueden cambiar durante la transición.
+
+Cada supuesto requiere indicadores propios. No debe inferirse coordinación central de una sucesión de conflictos; tampoco debe clasificarse una huelga, protesta universitaria, oposición legislativa o litigio como sabotaje sin evidencia de ilegalidad, coerción o coordinación indebida.
+
+### Cadena de riesgo y explicaciones alternativas
+
+| Mecanismo hipotético | Consecuencia posible | Explicación alternativa que debe contrastarse |
+|---|---|---|
+| Sentencias que no se ejecutan o decisiones bloqueadas | Incapacidad de aplicar reformas | Conflicto de competencias, errores de procedimiento o recurso legal legítimo |
+| Cadena de mando coercitiva fragmentada | Riesgo de violencia, impunidad o desobediencia | Reorganización, incertidumbre de mando o problemas de capacidad |
+| Presupuesto sin caja suficiente | Atrasos, inflación o deterioro de servicios | Caída de ingresos, deuda heredada, choque externo o mala priorización |
+| Protestas y huelgas | Interrupción de servicios y pérdida de confianza | Reivindicaciones legítimas, condiciones laborales deterioradas o negociación fallida |
+| Dependencia de un solo patrocinador externo | Vulnerabilidad a cambios de política | Diversificación insuficiente o ausencia de acuerdos multilaterales |
+| Revisión amplia de contratos | Retraso de inversión y litigios | Revisión legal necesaria, incumplimientos previos o incertidumbre regulatoria |
+
+### Indicadores de activación y seguimiento
+
+La prueba de estrés debe usar indicadores observables y desagregados, no porcentajes de control político atribuidos sin método:
+
+- proporción de sentencias firmes ejecutadas y tiempo de ejecución;
+- vacantes, procedimientos y decisiones de nombramiento en órganos constitucionales;
+- cumplimiento de órdenes legales y trazabilidad de la cadena de mando;
+- presupuesto aprobado frente a caja efectivamente disponible y ejecutada;
+- pagos laborales y pensionales realizados frente a obligaciones vencidas, con protección de datos;
+- horas de electricidad, continuidad y calidad del agua, disponibilidad de atención sanitaria y días operativos de centros educativos;
+- transferencias intergubernamentales realizadas según fórmula y servicios entregados;
+- incidentes de violencia política, investigaciones independientes y garantías de protesta;
+- financiación comprometida frente a desembolsos recibidos, licencias y vencimientos contractuales.
+
+Los indicadores deben publicarse con fecha, definición, fuente, cobertura y límites. No se asignan umbrales numéricos hasta contar con líneas base y responsables técnicos.
+
+### Respuestas institucionales que preservan derechos
+
+- pactos públicos de reconocimiento de resultados y procedimientos de impugnación;
+- continuidad administrativa con protección del funcionariado profesional y responsabilidad individual por incumplimientos;
+- auditorías independientes y publicación de obligaciones fiscales y laborales;
+- negociación colectiva y mediación sin criminalizar reivindicaciones;
+- protección no discriminatoria de servicios esenciales y transferencias territoriales;
+- subordinación constitucional de la fuerza armada y policía, con garantías de carrera y rendición de cuentas;
+- revisión contractual individualizada, con debido proceso, transparencia y respeto a obligaciones válidas;
+- diversificación de interlocución y financiación externa.
+
+No se recomienda una purga general de funcionarios, una suspensión indiscriminada de derechos, ni un acuerdo de impunidad para asegurar gobernabilidad. La capacidad estatal debe reconstruirse sin reproducir la captura partidista.
+
+### Qué puede falsar o reducir el escenario
+
+El riesgo perdería fuerza si se verifica una renovación institucional con independencia, ejecución regular de sentencias, obediencia a cadenas de mando legales, cooperación territorial basada en competencias, financiación fiscal sostenible y continuidad de servicios aun ante alternancia política. También debe revisarse si los bloqueos atribuidos a captura resultan ser conflictos jurídicos ordinarios o problemas de recursos sin coordinación política.
+
+### Límite comparativo
+
+Nicaragua, Irak, Afganistán, Haití, Líbano y Libia no son equivalentes predictivos. Sus estructuras políticas, conflictos, intervenciones, instituciones y condiciones territoriales difieren. La comparación debe identificar mecanismos concretos —veto institucional, fragmentación coercitiva, dependencia externa, crisis fiscal— y no trasladar etiquetas ni secuencias completas.
+
+La evidencia contemporánea, los límites del escenario y sus fuentes se documentan en la [integración semanal del 20 de diciembre de 2026](../sources/integracion-semanal-2026-12-20.md).
